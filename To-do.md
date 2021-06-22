@@ -9,8 +9,31 @@
 #### ~~0. 🎯 Project~~  
 #### ~~0. 📝Review Music Player~~  
 #### ~~0. Android New Project with decent Architecther/ Compose~~   
+</br>  
 
-## To do Detail 
+
+## Weekly
+
+|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|21|22|23|24|25|26|27|
+|🖥️ Spring Study [1/7]|📚 운영체제 Study [3/12]||||||   
+📚 운영체제 Study [2/12]|🖥️ Spring Study [1/7]||||||
+⚡ RxJava, ReactiveX|👍 Join J2KB|||||| 
+
+</br>  
+
+
+## Daily 
+|Time|Contents|
+|:--:|:--:|
+|5|📚 운영체제[3/12]|
+|2|🖥️ Spring Task[2/7]|
+
+</br>  
+
+
+## History 
 |Date.|Todo|Title|Steps|Link||
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |June 14| 🎯| MusicPlayer | 7/7||
@@ -32,18 +55,3 @@
 |June 21| :books:| 쉽게 배우는 운영체제| 2/12 ||
 
 </br>    
-
-## Weekly
-
-|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|21|22|23|24|25|26|27|
-|🖥️ Spring Study [1/7]|📚 운영체제 Study [3/12]||||||   
-📚 운영체제 Study [2/12]|🖥️ Spring Study [1/7]||||||
-⚡ RxJava, ReactiveX|👍 Join J2KB|||||| 
-
-## Daily 
-|Time|Contents|
-|:--:|:--:|
-|5|📚 운영체제[3/12]|
-|2|🖥️ Spring Task[2/7]|
