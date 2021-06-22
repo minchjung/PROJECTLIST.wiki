@@ -20,6 +20,7 @@
 |✍️ Spring Study [1/7]|📚 운영체제 Study [3/12]||||||   
 📚 운영체제 Study [2/12]|✍️ Spring Study [2/7]||||||
 ⚡ RxJava, ReactiveX|💖 Join J2KB|||||| 
+💖 Spring Camp Start||||||| 
 
 </br>  
 
@@ -27,7 +28,20 @@
 ## History 
 |Date.|Todo|Title|Steps|
 |:---:|:---:|:---:|:---:|
-|June 14| 🎯| MusicPlayer | 7/7|
+|June 1| 🎯| Aduino Sensor|-|
+|June 2| 🎯| Aduino Sensor|-|
+|June 3| 🎯| Aduino Sensor|-|
+|June 4| 🎯| Aduino Sensor|-|
+|June 5| 🎯| Aduino Sensor|-|
+|June 6| 🎯| Aduino Sensor|-|
+|June 7| 🎯| Aduino Sensor|👍|
+|June 8| 🎯| MusicPlayer | 1/7|
+|June 9| 🎯| MusicPlayer | 2/7|
+|June 10| 🎯| MusicPlayer | 3/7|
+|June 11| 🎯| MusicPlayer | 4/7|
+|June 12| 🎯| MusicPlayer | 5/7|
+|June 13| 🎯| MusicPlayer | 6/7|
+|June 14| 🎯| MusicPlayer |👍|
 |June 15| 📝|MusicPlayer| 1/1 |
 |June 15| 📚| HTTP | 10/41 |
 |June 16| 🔨| Calendar | 1/20 |
@@ -36,7 +50,7 @@
 |June 17| 📚| HTTP| 31/41 |
 |June 17| 📚| 쉽게 배우는 운영체제| 1/12 |
 |June 18| 🔨| Crawling Articles| 2/20|
-|June 18| 📚| HTTP| 41/41 |
+|June 18| 📚| HTTP| 👍 |
 |June 19| 🔨| Crawling Stock info | 3/20|
 |June 19| 📚| 쉽게 배우는 운영체제| 1.5/12 |
 |June 20| 🔨|Crawling Stock info | 4/20|
