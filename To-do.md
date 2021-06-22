@@ -2,7 +2,7 @@
 ## Work to do JUNE-2021
 #### 1. 🔨 Refactoring old projects [link](https://github.com/minchjung/PROJECTLIST)
 #### 2. 🖥️ Spring MVC [link](https://github.com/minchjung/Spring)
-#### 3. ✍️ Spring Study[link](https://github.com/minchjung/SpringCampStudy)
+#### 3. ✍️ Spring Study [link](https://github.com/minchjung/SpringCampStudy)
 #### 4. 📚 Network System and OS Study by Book [link](https://github.com/minchjung/termsStudy/wiki)
 #### 5. 🍎 Data Structure, Algorithm [link](https://github.com/minchjung/DataStructure)
 #### 6. ⚡ NEW  Subject to learn  
@@ -29,7 +29,7 @@
 |:---:|:---:|:---:|:---:|
 |June 14| 🎯| MusicPlayer | 7/7|
 |June 15| 📝|MusicPlayer| 1/1 |
-|June 15| 📚:| HTTP | 10/41 |
+|June 15| 📚| HTTP | 10/41 |
 |June 16| 🔨| Calendar | 1/20 |
 |June 16| 📚| HTTP| 21/41 |
 |June 17| ✍️| Spring-MVC| 68/122|
