@@ -62,7 +62,7 @@
 |June 19| 🔨| Crawling Stock info | 3/20|
 |June 19| 📚| 쉽게 배우는 운영체제| 1.5/12 |
 |June 20| 🔨|Crawling Stock info | 4/20|
-|June 20| 🍎|재귀함수 와 콜백 차이점|
+|June 20| 🍎|재귀함수 와 콜백 차이점|👍|
 #### Week4 Spring 스터디 및 new Project 준비 + CS 스터디 on Going 
 |Date.|Todo|Title|Steps|
 |:---:|:---:|:---:|:---:|
