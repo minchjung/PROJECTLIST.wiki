@@ -40,7 +40,7 @@
 |21|22|23|24|25|26|27|
 |🖥️ Spring Study [1/7]|📚 운영체제 Study [3/12]||||||   
 📚 운영체제 Study [2/12]|🖥️ Spring Study [1/7]||||||
-⚡ RxJava, ReactiveX||||||| 
+⚡ RxJava, ReactiveX|👍 Join J2KB|||||| 
 
 ## Daily 
 |Time|Contents|
