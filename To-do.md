@@ -26,7 +26,7 @@
 
 
 ## History
-### Week1 🥇   [Android Project] Aduino Sensor 
+#### Week1 🥇   [Android Project] Aduino Sensor 
 |Date.|Todo|Title|Steps|
 |:---:|:---:|:---:|:---:|
 |June 1| 🎯| Aduino Sensor|-|
@@ -36,7 +36,7 @@
 |June 5| 🎯| Aduino Sensor|-|
 |June 6| 🎯| Aduino Sensor|-|
 |June 7| 🎯| Aduino Sensor|👍|
-### Week2 🥇  [Android Project] Music Player 
+#### Week2 🥇  [Android Project] Music Player 
 |Date.|Todo|Title|Steps|
 |:---:|:---:|:---:|:---:|
 |June 8| 🎯| MusicPlayer | 1/7|
@@ -47,7 +47,7 @@
 |June 13| 🎯| MusicPlayer | 6/7|
 |June 14| 🎯| MusicPlayer |👍| 
 
-### Week3 CS 기초 스터디 및 project review
+#### Week3 CS 기초 스터디 및 project review
 |Date.|Todo|Title|Steps|
 |:---:|:---:|:---:|:---:|
 |June 15| 📝|MusicPlayer| 1/1 |
@@ -62,8 +62,8 @@
 |June 19| 🔨| Crawling Stock info | 3/20|
 |June 19| 📚| 쉽게 배우는 운영체제| 1.5/12 |
 |June 20| 🔨|Crawling Stock info | 4/20|
-|June 20| 🍎|Data-Structure 재귀함수 와 콜백 차이점|
-### Week4 Spring 스터디 및 new Project 준비 + CS 스터디 on Going 
+|June 20| 🍎|재귀함수 와 콜백 차이점|
+#### Week4 Spring 스터디 및 new Project 준비 + CS 스터디 on Going 
 |Date.|Todo|Title|Steps|
 |:---:|:---:|:---:|:---:|
 |June 21| ⚡| RxJava, ReactiveX|:sparkles:|
