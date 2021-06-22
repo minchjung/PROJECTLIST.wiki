@@ -24,15 +24,6 @@
 </br>  
 
 
-## Daily 
-|Time|Contents|
-|:--:|:--:|
-|5|📚 운영체제[3/12]|
-|2|🖥️ Spring Task[2/7]|
-
-</br>  
-
-
 ## History 
 |Date.|Todo|Title|Steps|Link||
 |:---:|:---:|:---:|:---:|:---:|:---:|
