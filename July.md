@@ -9,7 +9,7 @@
 <br></br>   
 
 ## Work Track   
-#### 1. 🍎 Algorithm [Link 🔗](https://github.com/minchjung/Algorithm/wiki) 
+#### 1. 🍎 Algorithm [ 🔗](https://github.com/minchjung/Algorithm/wiki) 
 |No.|Contents|Step1|Step2|Step3| 
 |:--:|:--:|:--:|:--:|:--:|
 | 1. | **BruteForce** |✅|⬜|⬜|  
@@ -21,7 +21,7 @@
 | 7. | **String-Sorting**|⬜|⬜|⬜|
 | 8. |**DP**|⬜|⬜|⬜| 
 
-#### 2. ✍️ Spring
+#### 2. ✍️ Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Status|Link| 
 |:--:|:--:|:--:|:--:|
 | 1. | **기능 파악** |✅| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)|   
@@ -29,6 +29,7 @@
 | 3. | **Task 03**|||
 | 4. | **Task 04**|||
 | 5. | **Task 05**|||
+#### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
 
 ## Monthly Plan 
 |Month|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
