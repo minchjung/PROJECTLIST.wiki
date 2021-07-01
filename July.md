@@ -36,7 +36,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
 ||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch | | | |
-| |🍎Bitmask |🍎Quick Sort|🍎BinarySearch | | | | |
+| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch  | | | |
 | | | | | | | | |
 | | | | | | | | |
 | | | | | | | | |
