@@ -16,7 +16,7 @@
 | 2. | **BFS**|✅|⬜|⬜| 
 | 3. | **Greedy** |✅|✅|⬜| 
 | 4. | **Bitmask** |✅|⬜|⬜|
-| 5. | **Binary** **Sort** |✅|✅|⬜| 
+| 5. | **Binary** **Sort** |✅|✅|✅| 
 | 6. | **Merge** **Sort** | ⬜|⬜|⬜| 
 | 7. | **String-Sorting**|⬜|⬜|⬜|
 | 8. |**DP**|⬜|⬜|⬜| 
@@ -35,9 +35,9 @@
 |Month|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
-||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch | | | |
-| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch  | | | |
-| | | | | | | | |
+||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | | | |
+| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  | | | |
+| | | | |🍎BinarySearch03 | | | |
 | | | | | | | | |
 | | | | | | | | |
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
