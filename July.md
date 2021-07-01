@@ -22,10 +22,10 @@
 | 8. |**DP**|⬜|⬜|⬜| 
 
 #### 2. ✍️ Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
-|No.|Contents|Status|Link| 
+|No.|Contents|Step01|Step02|Step03|Link| 
 |:--:|:--:|:--:|:--:|
-| 1. | **기능 파악** |✅| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)|   
-| 2. | **버그 파악**|✅|[🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)|
+| 1. | **기능 파악** |✅||| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)|   
+| 2. | **버그 파악**|✅|✅||[🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)|
 | 3. | **Task 03**|||
 | 4. | **Task 04**|||
 | 5. | **Task 05**|||
@@ -39,7 +39,7 @@
 | |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  | | | |
 | | | | |🍎BinarySearch03 | | | |
 | | | | | ✍️ Spring 버그 수정| | | |
-| | | | | | | | |
+| | | | |✍️ Spring 수정 사항 정리 | | | |
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
 | | | | | | | | |
 | | | | | | | | |
