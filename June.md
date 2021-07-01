@@ -91,4 +91,4 @@
  
  </br>      
 
-**👉**   [ **Next Month** ](https://github.com/minchjung/PROJECTLIST/wiki/July-2021)
+**👉**   [ **Next Month** ](https://github.com/minchjung/PROJECTLIST/wiki/July)
