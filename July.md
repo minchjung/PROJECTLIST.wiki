@@ -18,10 +18,10 @@
 | 5. | **Binary** **Sort** |✅|✅|✅| 
 | 6. | **Merge** **Sort** | ⬜|⬜|⬜| 
 | 7. | **String-Sorting**|⬜|⬜|⬜|
-| 9. |**Task**|⬜|⬜|⬜| 
-| 10. |**Task**|⬜|⬜|⬜| 
-| 11. |**Task**|⬜|⬜|⬜| 
-| 12. |**Task**|⬜|⬜|⬜| 
+| 9. |**DP**|⬜|⬜|⬜| 
+| 10. |**Recursion**|⬜|⬜|⬜| 
+| 11. |**BackTracking**|⬜|⬜|⬜| 
+| 12. |**Simulation**|⬜|⬜|⬜| 
 
 #### 2. ✍️ Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3|Link| 
