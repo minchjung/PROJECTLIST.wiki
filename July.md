@@ -36,7 +36,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
 ||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | ✍️ Spring 버그 수정Ver02| | |
-| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Init | | |
+| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Build | | |
 | | | | |🍎BinarySearch03 | | | |
 | | | | | ✍️ Spring 버그 수정| | | |
 | | | | |✍️ Spring 내용 정리 | | | |
