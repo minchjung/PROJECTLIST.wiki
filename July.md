@@ -76,9 +76,10 @@
 |June 29| 🍎Algorithm|Quick Sort|[🔗 ](https://github.com/minchjung/Algorithm/wiki/Quick-Sort)|
 ||🍎Algorithm|Greedy02|[🔗 ](https://github.com/minchjung/Algorithm/wiki/Greedy02)|
 |June 30| ✈️ |Trip||
-|June 1| 🍎Algorithm |BinarySearch01|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch)|
+|July 1| 🍎Algorithm |BinarySearch01|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch)|
 || 🍎Algorithm |BinarySearch02|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)|
 || 🍎Algorithm |BinarySearch03|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)|
-
+|| 🍎Algorithm |BinarySearch03|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)|
+|July 2|✍️ Spring 버그 수정|| [🔗](https://github.com/minchjung/SpringStudy/wiki/)
 #### Week2 
  </br>    
