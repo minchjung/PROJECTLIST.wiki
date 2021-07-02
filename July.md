@@ -24,13 +24,13 @@
 | 12. |**Simulation**|⬜|⬜|⬜| 
 
 #### 2. ✍️ Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
-|No.|Contents|Step1|Step2|Step3|Link| 
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| 1. | **기능 파악** |✅||| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)|   
-| 2. | **버그 파악**|✅|✅||[🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)|
-| 3. | **Task 03**|||
-| 4. | **Task 04**|||
-| 5. | **Task 05**|||
+|No.|Contents|Step1|Step2|Step3| 
+|:--:|:--:|:--:|:--:|:--:|
+| 1. | **기능 파악** |✅||
+| 2. | **버그 파악**|✅|✅|
+| 3. | **Task 03**||
+| 4. | **Task 04**||
+| 5. | **Task 05**||
 #### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
 
 ## Monthly Plan 
