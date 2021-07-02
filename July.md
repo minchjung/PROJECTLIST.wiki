@@ -39,7 +39,7 @@
 | |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Init | | |
 | | | | |🍎BinarySearch03 | | | |
 | | | | | ✍️ Spring 버그 수정| | | |
-| | | | |✍️ Spring 수정 사항 정리 | | | |
+| | | | |✍️ Spring 내용 정리 | | | |
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
 | | | | | | | | |
 | | | | | | | | |
