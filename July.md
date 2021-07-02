@@ -80,7 +80,9 @@
 || 🍎Algorithm |BinarySearch02|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)|
 || 🍎Algorithm |BinarySearch03|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)|
 || 🍎Algorithm |BinarySearch03|[🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)|
-||✍️ Spring Study|버그 수정| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)
-|July 2|✍️ Spring Study|버그 수정02| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9502)
+||✍️ Spring Study|버그 수정| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)|
+||✍️ Spring Study|수정 정리| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)|
+|July 2|✍️ Spring Study|버그 수정02| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9502)|
+|July 2|✍️ Spring Study|Test Build| |
 #### Week2 
  </br>    
