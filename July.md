@@ -27,7 +27,7 @@
 |No.|Contents|Step1|Step2|Step3| 
 |:--:|:--:|:--:|:--:|:--:|
 | 1. | **기능 파악** |✅||
-| 2. | **버그 수정**|✅|✅|
+| 2. | **버그 수정**|✅|✅|✅|
 | 3. | **Task 03**||
 | 4. | **Task 04**||
 | 5. | **Task 05**||
@@ -37,7 +37,7 @@
 |Month|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
-||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | ✍️ Spring 버그 수정Ver02| | |
+||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | ✍️ Spring 버그 수정Ver02|✍️ Spring 버그 수정 Ver03 | |
 | |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Build | | |
 | | |✈️여행| |🍎BinarySearch03 | | | |
 | | | | | ✍️ Spring 버그 수정| | | |
@@ -86,5 +86,7 @@
 ||✍️ Spring Study|수정 정리| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)|
 |July 2|✍️ Spring Study|버그 수정02| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9502)|
 ||✍️ Spring Study|Test Build| |
+|July 3|✍️ Spring Study|버그 수정03| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9503)|
+
 #### Week2 
  </br>    
