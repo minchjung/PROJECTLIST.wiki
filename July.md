@@ -39,7 +39,7 @@
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
 ||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | ✍️ Spring 버그 수정Ver02|✍️ Spring 버그 수정 Ver03 | |
 | |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Build | | |
-| | |✈️여행| |🍎BinarySearch03 | | | |
+| | |✈️여행| |🍎BinarySearch03 |💖라인 백엔드 세미나 | | |
 | | | | | ✍️ Spring 버그 수정| | | |
 | | | | |✍️ Spring 내용 정리 | | | |
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
