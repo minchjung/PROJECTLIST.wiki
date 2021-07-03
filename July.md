@@ -26,7 +26,7 @@
 #### 2. ✍️ Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3| 
 |:--:|:--:|:--:|:--:|:--:|
-| 1. | **기능 파악** |✅||
+| 1. | **기능 파악** |✅|✅|✅|
 | 2. | **버그 수정**|✅|✅|✅|
 | 3. | **Task 03**||
 | 4. | **Task 04**||
