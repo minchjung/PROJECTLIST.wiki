@@ -11,13 +11,13 @@
 #### 1. 🍎 Algorithm [ 🔗](https://github.com/minchjung/Algorithm/wiki) 
 |No.|Contents|Step1|Step2|Step3| 
 |:--:|:--:|:--:|:--:|:--:|
-| 1. | **BruteForce** |✅|⬜|⬜|  
-| 2. | **BFS**|✅|⬜|⬜| 
+| 1. | **BruteForce** |✅|✅|⬜|  
+| 2. | **BFS**|✅|✅|⬜| 
 | 3. | **Greedy** |✅|✅|⬜| 
 | 4. | **Bitmask** |✅|⬜|⬜|
 | 5. | **Binary** **Sort** |✅|✅|✅| 
 | 6. | **Merge** **Sort** | ⬜|⬜|⬜| 
-| 7. | **String-Sorting**|⬜|⬜|⬜|
+| 7. | **String-Sorting**|✅|✅|⬜|
 | 9. |**DP**|⬜|⬜|⬜| 
 | 10. |**Recursion**|⬜|⬜|⬜| 
 | 11. |**BackTracking**|⬜|⬜|⬜| 
@@ -37,10 +37,10 @@
 |Month|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
-||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | ✍️ Spring 버그 수정Ver02|✍️ Spring 버그 수정 Ver03 | |
-| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Build |💖 J2KB | |
-| | |✈️여행| |🍎BinarySearch03 |💖라인 백엔드 세미나 |🍎 DS-Stack | |
-| | | | | ✍️ Spring 버그 수정| | 🍎 DP-미완| |
+||🍎Greedy|🍎Greedy |✈️여행|🍎BinarySearch01 | ✍️ Spring 버그 수정Ver02|✍️ Spring 버그 수정 Ver03 |🍎 String-Stack |
+| |🍎Bitmask |🍎Quick Sort||🍎BinarySearch02  |✍️ Spring Test Case Build |💖 J2KB |🍎 String-Stack02 |
+| | |✈️여행| |🍎BinarySearch03 |💖라인 백엔드 세미나 |🍎 DS-Stack |🍎 BruteForce02 |
+| | | | | ✍️ Spring 버그 수정| | 🍎 DP-미완| 🍎 BFS02|
 | | | | |✍️ Spring 내용 정리 | | | |
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
 | | | | | | | | |
@@ -87,6 +87,11 @@
 |July 2|✍️ Spring Study|버그 수정02| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9502)|
 ||✍️ Spring Study|Test Build| |
 |July 3|✍️ Spring Study|버그 수정03| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9503)|
+||🍎Algorithm |Stack|[]() |  
+|July 4||🍎Algorithm |String Sort|[]() |  
+|||🍎Algorithm |String Sort02|[]() |  
+|||🍎Algorithm |BruteForce02|[]() |  
+|||🍎Algorithm |BFS02|[]() |  
 
 #### Week2 
  </br>    
