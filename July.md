@@ -88,10 +88,10 @@
 ||✍️ Spring Study|Test Build| |
 |July 3|✍️ Spring Study|버그 수정03| [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%9503)|
 ||🍎Algorithm |Stack|[]() |  
-|July 4||🍎Algorithm |String Sort|[]() |  
-||🍎Algorithm |String Sort02|[]() |  
-||🍎Algorithm |BruteForce02|[]() |  
-||🍎Algorithm |BFS02|[]() |  
+|July 4|🍎Algorithm |String Sort|[🔗](https://github.com/minchjung/Algorithm/wiki/String-Sort) |  
+||🍎Algorithm |String Sort02| [🔗] (https://github.com/minchjung/Algorithm/wiki/String-Sort02) |  
+||🍎Algorithm |BruteForce02| [🔗](https://github.com/minchjung/Algorithm/wiki/BruteForce02) |  
+||🍎Algorithm |BFS02| [🔗] (https://github.com/minchjung/Algorithm/wiki/BFS02) |  
 
 #### Week2 
  </br>    
