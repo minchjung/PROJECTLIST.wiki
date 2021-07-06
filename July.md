@@ -32,7 +32,7 @@
 | 4. | **Task 04**|⬜|⬜|⬜|
 | 5. | **Task 05**|⬜|⬜|⬜|
 
-### 2-02. 🍃 Spring Sub-Task   
+#### 2-02. 🍃 Spring Sub-Task   
 |No.|Contents|Step1|Step2|Step3| 
 |:--:|:--:|:--:|:--:|:--:|
 | 1. | **ResponseEntity**|⬜|⬜|⬜|
