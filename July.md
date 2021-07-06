@@ -31,8 +31,10 @@
 | 3. | **추가 조회**|⬜|⬜|⬜|
 | 4. | **Task 04**|⬜|⬜|⬜|
 | 5. | **Task 05**|⬜|⬜|⬜|
+
+### 2-02. 🍃 Spring Sub-Task   
 |No.|Contents|Step1|Step2|Step3| 
-### 2-02. 🍃 Spring Sub-Task 
+|:--:|:--:|:--:|:--:|:--:|
 | 1. | **ResponseEntity**|⬜|⬜|⬜|
 | 2. | **Querydsl**|⬜|⬜|⬜|
 | 3. | **JPQALquery**|⬜|⬜|⬜|
@@ -40,7 +42,7 @@
 #### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
 
 ## Monthly Plan 
-|Month      |Mon|Tue|Wed|Thu|Fri|Sat|Sun|
+| 7                 |  Mon      |       Tue    |   Wed       |       Thu       |           Fri          |        Sat         |      Sun      |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
 |                   |🍎Greedy   |🍎Greedy      |✈️여행       |🍎이진트리1      | 🍃버그 수정V2          | 🍃버그 수정V3      |🍎Stack     |
