@@ -42,19 +42,20 @@
 #### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
 
 ## Monthly Plan 
-| 7                 |  Mon      |       Tue    |   Wed       |       Thu       |           Fri          |        Sat         |      Sun      |
+| 7                 |  Mon       |       Tue    |     Wed       |       Thu       |        Fri       |        Sat         |      Sun      |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|[**Week1**](#Week1)|__28__|__29__|__30__|__1__|__2__|__3__|__4__|
-|                   |🍎Greedy   |🍎Greedy      |✈️여행       |🍎이진트리1      | 🍃버그 수정V2          | 🍃버그 수정V3      |🍎Stack     |
-|                   |🍎Bitmask  |🍎Quick Sort  |             |🍎이진트리2      | 🍃Test Build           | 💖 J2KB           |🍎Stack2        |
-|                   |           |✈️여행         |             |🍎이진트리3      | 💖라인 back-END세미나  | 🍎 DS-Stack        |🍎BruteForce2  |
-|                   |           |               |              | 🍃버그 수정     |                       | 🍎 DP-미완         |🍎BFS2         |
-|                   |           |               |              |🍃내용 정리      |                       |                    |                |
-|[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
-| |🚨DP1|🚨DP2| | | | |
-| |🍃Sub-Task1 |🍃Sub-Task2| | | | | |
-| | | | | | | | |
-| | | | | | | | |
+|[**Week1**](#Week1)|   __28__    |      __29__     |     __30__     |      __1__      |       __2__       |       __3__      |   __4__   |
+|                   |   🍎Greedy      |  🍎Greedy   |      ✈️여행    |   🍎이진트리1   |    🍃버그 수정V2   |   🍃버그 수정V3  |  🍎Stack |
+|                   |   🍎Bitmask   |  🍎Quick Sort  |                |   🍎이진트리2   |    🍃Test Build    |   💖 J2KB       |  🍎Stack2 |      
+|                   |              |       ✈️여행       |               |    🍎이진트리3   |    💖라인세미나    |   🍎 DS-Stack    |  🍎BruteForce2  |
+|                   |              |                    |                |    🍃버그 수정     |                    |   🍎 DP-미완     |  🍎BFS2 |
+|                   |              |                    |                |    🍃내용 정리      |                    |                  |         |
+|[**Week2**](#Week2)|     __5__       |       __6__     |    __7__   |      __8__      |       __9__       |       __10__      |   __11__   ||
+|                   |     🚨DP1       |      🚨DP2      |         |          |         |                       |
+|                   | 🍃ResponseEntity|🍃ResponseEntity | | | | | |
+|                   | | | | | | | |
+|                   | | | | | | | |
+
 |[**Week3**](#Week3)| __12__ | __13__ | __14__ | __15__ | __16__ | __17__ | __18__ |
 | | | | | | | | |
 | | | | | | | | |
