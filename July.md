@@ -1,10 +1,10 @@
 ## Work to Do 
 [**Prev**](https://github.com/minchjung/PROJECTLIST/wiki/June-2021)  
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)
-#### 2. ✍️ Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)
+#### 2. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)
 #### 3. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)
-#### 4. ⚡ ReactiveX 
-#### 5. 🎯 New Project   
+#### ~~4. ⚡ ReactiveX~~ 
+#### 5. 🎯 New Project  👈 __GOZLOCK__
 <br></br>   
 
 ## Work Track   
@@ -18,19 +18,25 @@
 | 5. | **Binary** **Sort** |✅|✅|✅| 
 | 6. | **Merge** **Sort** | ⬜|⬜|⬜| 
 | 7. | **String-Sorting**|✅|✅|⬜|
-| 9. |**DP**|⬜|⬜|⬜| 
+| 9. |**DP**|🚨|🚨|⬜| 
 | 10. |**Recursion**|⬜|⬜|⬜| 
 | 11. |**BackTracking**|⬜|⬜|⬜| 
 | 12. |**Simulation**|⬜|⬜|⬜| 
 
-#### 2. ✍️ Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
+#### 2-01. 🍃 Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3| 
 |:--:|:--:|:--:|:--:|:--:|
 | 1. | **기능 파악** |✅|✅|✅|
 | 2. | **버그 수정**|✅|✅|✅|
-| 3. | **Task 03**||
-| 4. | **Task 04**||
-| 5. | **Task 05**||
+| 3. | **추가 조회**|⬜|⬜|⬜|
+| 4. | **Task 04**|⬜|⬜|⬜|
+| 5. | **Task 05**|⬜|⬜|⬜|
+|No.|Contents|Step1|Step2|Step3| 
+### 2-02. 🍃 Spring Sub-Task 
+| 1. | **ResponseEntity**|⬜|⬜|⬜|
+| 2. | **Querydsl**|⬜|⬜|⬜|
+| 3. | **JPQALquery**|⬜|⬜|⬜|
+
 #### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
 
 ## Monthly Plan 
@@ -42,9 +48,10 @@
 | | |✈️여행| |🍎BinarySearch03 |💖라인 백엔드 세미나 |🍎 DS-Stack |🍎 BruteForce02 |
 | | | | | ✍️ Spring 버그 수정| | 🍎 DP-미완| 🍎 BFS02|
 | | | | |✍️ Spring 내용 정리 | | | |
+
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
-| | | | | | | | |
-| | | | | | | | |
+| |🚨DP1|🚨DP2| | | | |
+| |🍃Sub-Task1 |🍃Sub-Task2| | | | | |
 | | | | | | | | |
 | | | | | | | | |
 |[**Week3**](#Week3)| __12__ | __13__ | __14__ | __15__ | __16__ | __17__ | __18__ |
