@@ -48,7 +48,6 @@
 | | |✈️여행| |🍎BinarySearch03 |💖라인 백엔드 세미나 |🍎 DS-Stack |🍎 BruteForce02 |
 | | | | | ✍️ Spring 버그 수정| | 🍎 DP-미완| 🍎 BFS02|
 | | | | |✍️ Spring 내용 정리 | | | |
-
 |[**Week2**](#Week2)| __5__ | __6__ | __7__ | __8__ | __9__ | __10__ | __11__ |
 | |🚨DP1|🚨DP2| | | | |
 | |🍃Sub-Task1 |🍃Sub-Task2| | | | | |
