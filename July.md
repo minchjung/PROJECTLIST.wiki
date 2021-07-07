@@ -110,5 +110,11 @@
 ||🍎Algorithm |BruteForce02| [🔗](https://github.com/minchjung/Algorithm/wiki/BruteForce02) |  
 ||🍎Algorithm |BFS02| [🔗](https://github.com/minchjung/Algorithm/wiki/BFS02) |  
 
-#### Week2 
+#### Week2  
+|Date.|ToDo|Contents|Link|
+|:---:|:---:|:---:|:---:|
+|July 5| 🍃|__ResponseEntity__|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity)| 
+|July 7| 🍎|__DP1__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP)|
+|      | 🍎|__DP2__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
+|      |📚 |__OS_Ch4__|[🔗](https://github.com/minchjung/CSstudy/wiki/CH4)|
  </br>    
