@@ -113,8 +113,8 @@
 #### Week2  
 |Date.|ToDo|Contents|Link|
 |:---:|:---:|:---:|:---:|
-|July 5| 🍃|__ResponseEntity__|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity)| 
-|July 7| 🍎|__DP1__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP)|
-|      | 🍎|__DP2__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
-|      |📚 |__OS_Ch4__|[🔗](https://github.com/minchjung/CSstudy/wiki/CH4)|
+|July 5| 🍃Spring-Sub01|__ResponseEntity__|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity)| 
+|July 7| 🍎Algorithm|__DP1__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP)|
+|      | 🍎Algorithm|__DP2__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
+|      | 📚OS |__Ch4__|[🔗](https://github.com/minchjung/CSstudy/wiki/CH4)|
  </br>    
