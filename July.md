@@ -116,5 +116,5 @@
 |July 5| 🍃Spring-Sub01|__ResponseEntity__|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity)| 
 |July 7| 🍎Algorithm|__DP1__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP)|
 |      | 🍎Algorithm|__DP2__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
-|      | 📚OS |__Ch4__|[🔗](https://github.com/minchjung/CSstudy/wiki/CH4)|
+|      | 📚OS |__Ch4__|[🔗](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)|
  </br>    
