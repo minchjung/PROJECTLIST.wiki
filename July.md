@@ -39,7 +39,14 @@
 | 2. | **Querydsl**|⬜|⬜|⬜|
 | 3. | **JPQALquery**|⬜|⬜|⬜|
 
-#### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8) 
+#### 3. 📚 OS Study [🔗](https://github.com/minchjung/CSstudy/wiki/%EC%A0%84%EC%B2%B4-%EB%AA%A9%EC%B0%A8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)   
+|No.|Contents|Status| 
+|:--:|:--:|:--:|
+| 1. | Ch.4 CPU 스케줄링|✅ |
+| 2. | Ch.5 | ⬜ |
+| 3. | Ch.6 | ⬜ |
+| 4. | Ch.7 | ⬜ |
+| 5. | Ch.8 | ⬜ |
 
 ## Monthly Plan 
 | 7                 |  Mon       |       Tue    |     Wed       |       Thu       |        Fri       |        Sat         |      Sun      |
