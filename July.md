@@ -18,7 +18,7 @@
 | 5. | **Binary** **Sort** |✅|✅|✅| 
 | 6. | **Merge** **Sort** | ⬜|⬜|⬜| 
 | 7. | **String-Sorting**|✅|✅|⬜|
-| 9. |**DP**|✅|✅|⬜| 
+| 9. |**DP**|✅|✅|✅| 
 | 10. |**Recursion**|⬜|⬜|⬜| 
 | 11. |**BackTracking**|⬜|⬜|⬜| 
 | 12. |**Simulation**|⬜|⬜|⬜| 
@@ -58,7 +58,7 @@
 |                   |               |                    |                |    🍃버그 수정     |                    |   🍎 DP-미완     |  🍎BFS2 |
 |                   |               |                    |                |    🍃내용 정리      |                    |                  |         |
 |[**Week2**](#Week2)|     __5__       |       __6__     |    __7__   |      __8__      |       __9__       |       __10__      |   __11__   ||
-|                   |   __💊식중독__  |   __🚨DP1__  |   __🍎DP1__   |            |           |                   |
+|                   |   __💊식중독__  |   __🚨DP1__  |   __🍎DP1__   |  __🍎DP2_   |           |                   |
 |                   | __🍃Sub-Task1__|    __🚨DP2__  |  __🍎DP2__ |     | | | |
 |                   |                |               |  __📚 OS_Ch4__  | | | | |
 |                   | | | | | | | |
@@ -114,7 +114,9 @@
 |Date.|ToDo|Contents|Link|
 |:---:|:---:|:---:|:---:|
 |July 5| 🍃Spring-Sub01|__ResponseEntity__||
-|July 7| 🍎Algorithm|__DP1__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP)|
-|      | 🍎Algorithm|__DP2__|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
-|      | 📚OS |__Ch4__|[🔗](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)|
+|July 7| 🍎Algorithm|DP1|[🔗](https://github.com/minchjung/Algorithm/wiki/DP)|
+|      | 🍎Algorithm|DP2|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
+|      | 📚OS |Ch4|[🔗](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)|
+|July 8| 🍎Algorithm|DP3|[🔗](https://github.com/minchjung/Algorithm/wiki/DP03)|
+
  </br>    
