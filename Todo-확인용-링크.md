@@ -16,6 +16,3 @@
 * [__Todo__ 메인2 :ReponseEntity](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity(SubTask01))         
 #### 3. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)    
 * [__Todo__ 추가: 운영체제 CH4](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)      
-#### ~~4. ⚡ ReactiveX~~ 
-#### 5. 🎯 New Project  👈 __GOZLOCK__
-<br></br>   
