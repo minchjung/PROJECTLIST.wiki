@@ -60,7 +60,7 @@
 |[**Week2**](#Week2)|     __5__       |       __6__     |    __7__   |      __8__      |       __9__       |       __10__      |   __11__   ||
 |                   |   __💊식중독__  |   __🚨DP1__  |   __🍎DP1__   |  🍎DP2_    | 🍃 추가 조회 기능 |                   |
 |                   | __🍃Sub-Task1__|    __🚨DP2__  |  __🍎DP2__   | 🍃Sub-Task1 |🍃Sub-Task1 | | |
-|                   |                |               |  __📚 OS_Ch4__  | 🍃추가 조회 기능|🍎DP2 | | |
+|                   |                |               |  __📚 OS_Ch4__  | 🍃추가 조회 기능|🍎BFS3 | | |
 |                   | | | | | | | |
 |[**Week3**](#Week3)| __12__       | __13__       | __14__      | __15__      | __16__      | __17__     | __18__     |
 |                   |              |              |             |             |             |            |            |
@@ -118,7 +118,11 @@
 |      | 🍎Algorithm|DP2|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
 |      | 📚OS |Ch4|[🔗](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)|
 |July 8| 🍎Algorithm|DP3|[🔗](https://github.com/minchjung/Algorithm/wiki/DP03)|
-|      |🍃Spring-Sub01|ResponseEntity||
-|      |🍃Spring|추가 조회 기능| |
+|      |🍃Spring-Sub01|ResponseEntity|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity(SubTask01))|
+|      |🍃Spring|추가 조회 기능| [🔗](https://github.com/minchjung/SpringStudy/wiki/Entity-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)|  
+|July 9| 🍎Algorithm|BFS3|[🔗](https://github.com/minchjung/Algorithm/wiki/BFS03)|
+|      |🍃Spring-Sub01|ResponseEntity|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity(SubTask01))|
+|      |🍃Spring|추가 조회 기능| [🔗](https://github.com/minchjung/SpringStudy/wiki/Entity-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)|  
+
 
  </br>    
