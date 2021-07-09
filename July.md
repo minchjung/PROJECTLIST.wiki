@@ -58,9 +58,9 @@
 |                   |               |                    |                |    🍃버그 수정     |                    |   🍎 DP-미완     |  🍎BFS2 |
 |                   |               |                    |                |    🍃내용 정리      |                    |                  |         |
 |[**Week2**](#Week2)|     __5__       |       __6__     |    __7__   |      __8__      |       __9__       |       __10__      |   __11__   ||
-|                   |   __💊식중독__  |   __🚨DP1__  |   __🍎DP1__   |  __🍎DP2_   |           |                   |
-|                   | __🍃Sub-Task1__|    __🚨DP2__  |  __🍎DP2__ |     | | | |
-|                   |                |               |  __📚 OS_Ch4__  | | | | |
+|                   |   __💊식중독__  |   __🚨DP1__  |   __🍎DP1__   |  🍎DP2_    | 🍃 추가 조회 기능 |                   |
+|                   | __🍃Sub-Task1__|    __🚨DP2__  |  __🍎DP2__   | 🍃Sub-Task1 |🍃Sub-Task1 | | |
+|                   |                |               |  __📚 OS_Ch4__  | 🍃추가 조회 기능|🍎DP2 | | |
 |                   | | | | | | | |
 |[**Week3**](#Week3)| __12__       | __13__       | __14__      | __15__      | __16__      | __17__     | __18__     |
 |                   |              |              |             |             |             |            |            |
@@ -118,5 +118,7 @@
 |      | 🍎Algorithm|DP2|[🔗](https://github.com/minchjung/Algorithm/wiki/DP02)|
 |      | 📚OS |Ch4|[🔗](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)|
 |July 8| 🍎Algorithm|DP3|[🔗](https://github.com/minchjung/Algorithm/wiki/DP03)|
+|      |🍃Spring-Sub01|ResponseEntity||
+|      |🍃Spring|추가 조회 기능| |
 
  </br>    
