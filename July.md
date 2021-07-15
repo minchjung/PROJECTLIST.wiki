@@ -32,12 +32,13 @@
 | 6. | **Merge** **Sort** | ⬜|⬜|⬜| 
 | 7. | **String-Sorting**|✅|✅|⬜|
 | 9. |**DP**|✅|✅|✅| 
-| 10. |**Recursion**|⬜|⬜|⬜| 
-| 11. |**BackTracking**|⬜|⬜|⬜| 
-| 12. |**Simulation**|⬜|⬜|⬜| 
-| 13. |**Topological Sort**|✅|✅|⬜| 
-| 14. |**Topological Sort2**|⬜|⬜|⬜| 
-| 15. |**DP more**|✅|⬜|⬜| 
+| 10. |**DP more**|✅|⬜|⬜|
+| 11. |**Recursion**|⬜|⬜|⬜| 
+| 12. |**BackTracking**|⬜|⬜|⬜| 
+| 13. |**Simulation**|⬜|⬜|⬜| 
+| 14. |**Topological Sort**|✅|✅|✅| 
+| 15. |**Topological Sort2**|✅|✅|⬜| 
+| 16. |**Tree**|✅|⬜|⬜| 
 
 #### 2-01. 🍃 Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3| 
