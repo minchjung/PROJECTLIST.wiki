@@ -152,7 +152,7 @@
 |July 14| 🍃Spring| MVC 강의||
 |      |🍎Algorithm|Topo1|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo1)|
 |      |🍎Algorithm|Topo2|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo2)|
-|July 15|🍎Algorithm|Topo5|[🔗](https://github.com/minchjung/Algorithm/wiki/DP05)|
+|July 15|🍎Algorithm|DP5|[🔗](https://github.com/minchjung/Algorithm/wiki/DP05)|
 
 
  </br>    
