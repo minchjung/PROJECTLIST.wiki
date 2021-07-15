@@ -85,7 +85,7 @@
 |                   |    🍎Greedy |   🍎DP4     |  🍎Topo1    |    🍎Topo4   |             |            |            |
 |                   |    🕹️KaKao  | 🍃 MVC 강의re|  🍎Topo2   |    🍎Topo5   |             |            |            |
 |                   |              |              |             |   🍎Tree1 |             |            |            |
-|                   |              |              |             |             |             |            |            |
+|                   |              |              |             |   🍎Greedy2  |             |            |            |
 |                   |              |              |             |             |             |            |            |
 |[**Week4**](#Week4)| **19** | **20** | **21** | **22** | **23** | **24** | **25** |
 | | | | | | | | |
@@ -157,6 +157,8 @@
 |       |🍎Algorithm|Topo4|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo4)|
 |       |🍎Algorithm|Topo5|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo5)|
 |       |🍎Algorithm|Tree1|[🔗](https://github.com/minchjung/Algorithm/wiki/Tree1)|
+|       |🍎Algorithm|Greedy2|[🔗](https://github.com/minchjung/Algorithm/wiki/Greedy02)|
+
 
  </br>    
 
