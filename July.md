@@ -35,6 +35,9 @@
 | 10. |**Recursion**|⬜|⬜|⬜| 
 | 11. |**BackTracking**|⬜|⬜|⬜| 
 | 12. |**Simulation**|⬜|⬜|⬜| 
+| 13. |**Topological Sort**|✅|✅|⬜| 
+| 14. |**Topological Sort2**|⬜|⬜|⬜| 
+| 15. |**DP more**|✅|⬜|⬜| 
 
 #### 2-01. 🍃 Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3| 
@@ -77,9 +80,9 @@
 |                   |                |               |  __📚 OS_Ch4__  | 🍃추가 조회 기능|🍎BFS3    | | |
 |                   | | | | | | | |
 |[**Week3**](#Week3)| __12__       | __13__       | __14__      | __15__      | __16__      | __17__     | __18__     |
-|                   |              |              |             |             |             |            |            |
-|                   |              |              |             |             |             |            |            |
-|                   |              |              |             |             |             |            |            |
+|                   |    🍃Task4  |   🍃Task4    |🍃 MVC 강의re|   🍎Topo3    |             |             |            |            |
+|                   |    🍎Greedy |   🍎DP4     |  🍎Topo1    |             |             |            |            |
+|                   |    🕹️KaKao  | 🍃 MVC 강의re|  🍎Topo2   |             |             |            |            |
 |                   |              |              |             |             |             |            |            |
 |                   |              |              |             |             |             |            |            |
 |                   |              |              |             |             |             |            |            |
@@ -95,7 +98,8 @@
 | | | | | | | | |  
 
  ✍️ 📚 💚 ⚡ 🍎 🎯     
- 🔨 📙 💖 💤 👍 🧹 🍃     
+ 🔨 📙 💖 💤 👍 🧹 🍃   
+:a  
 <br></br>   
 <br></br>   
  [__TOP__](#Work-to-Do) 
@@ -136,6 +140,19 @@
 |July 9| 🍎Algorithm|BFS3|[🔗](https://github.com/minchjung/Algorithm/wiki/BFS03)|
 |      |🍃Spring-Sub01|ResponseEntity|[🔗](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity(SubTask01))|
 |      |🍃Spring|추가 조회 기능| [🔗](https://github.com/minchjung/SpringStudy/wiki/Entity-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)|  
+
+#### Week3  
+|Date.|ToDo|Contents|Link|
+|:---:|:---:|:---:|:---:|
+|July 12| 🍃Spring|Task4||
+|      |🍎Algorithm|Greedy|[🔗](https://github.com/minchjung/Algorithm/wiki/Greedy02)|
+|July 13| 🍃Spring|Task4||
+|       | 🍃Spring| MVC 강의||
+|      |🍎Algorithm|DP4|[🔗](https://github.com/minchjung/Algorithm/wiki/DP04)|
+|July 14| 🍃Spring| MVC 강의||
+|      |🍎Algorithm|Topo1|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo1)|
+|      |🍎Algorithm|Topo2|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo2)|
+|July 15|🍎Algorithm|Topo3|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo3)|
 
 
  </br>    
