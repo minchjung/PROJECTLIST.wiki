@@ -5,7 +5,7 @@
 * [__Todo__ 추가: BOJ2](https://github.com/minchjung/Algorithm/wiki/DP02)  
 * [__Todo__ 추가: BOJ3](https://github.com/minchjung/Algorithm/wiki/DP03)  
 * [__Todo__ 추가: BOJ4](https://github.com/minchjung/Algorithm/wiki/BFS03)  
-* [__Todo__ 추가: BOJ5 미해결](https://github.com/minchjung/Algorithm/wiki/BFS04)  
+* [__Todo__ 추가: BOJ5](https://github.com/minchjung/Algorithm/wiki/Greedy02)  
 * [__ToDO__ extra: Programmers1](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_01/py.py)  
 * [__ToDO__ extra: Programmers2](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_02/py.py)  
 * [__ToDO__ extra: Programmers3 미해결](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_03/py.py)  
