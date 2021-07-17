@@ -33,9 +33,9 @@
 | 7. | **String-Sorting**|✅|✅|⬜|
 | 9. |**DP**|✅|✅|✅| 
 | 10. |**DP more**|✅|⬜|⬜|
-| 11. |**Recursion**|⬜|⬜|⬜| 
-| 12. |**BackTracking**|⬜|⬜|⬜| 
-| 13. |**Simulation**|⬜|⬜|⬜| 
+| 11. |**Backtracking**|⬜|⬜|⬜| 
+| 12. |**Simulation**|⬜|⬜|⬜| 
+| 13. |**Bellman Ford**|✅|⬜|⬜| 
 | 14. |**Topological Sort**|✅|✅|✅| 
 | 15. |**Topological Sort2**|✅|✅|⬜| 
 | 16. |**Tree**|✅|⬜|⬜| 
@@ -46,7 +46,7 @@
 | 1. | **기능 파악** |✅|✅|✅|
 | 2. | **버그 수정**|✅|✅|✅|
 | 3. | **추가 조회**|✅|✅|✅|
-| 4. | **Task 04**|⬜|⬜|⬜|
+| 4. | **Entity column Top10 조회**|✅|✅|✅|
 | 5. | **Task 05**|⬜|⬜|⬜|
 
 #### 2-02. 🍃 Spring Sub-Task   
@@ -81,9 +81,9 @@
 |                   |                |               |  __📚 OS_Ch4__  | 🍃추가 조회 기능|🍎BFS3    | | |
 |                   | | | | | | | |
 |[**Week3**](#Week3)| __12__       | __13__       | __14__      | __15__      | __16__      | __17__     | __18__     |
-|                   |    🍃Task4  |   🍃Task4    |🍃 MVC 강의re|   🍎Topo3   |             |             |            |            |
-|                   |    🍎Greedy |   🍎DP4     |  🍎Topo1    |    🍎Topo4   |             |            |            |
-|                   |    🕹️KaKao  | 🍃 MVC 강의re|  🍎Topo2   |    🍎Topo5   |             |            |            |
+|                   | 🍃Top10 조회| 🍃Top10 조회|🍃 MVC 강의re|   🍎Topo3   | 🍃 MVC 강의re | ❤️ System Design |            |            |
+|                   |    🍎Greedy |   🍎DP4     |  🍎Topo1    |    🍎Topo4   |🍃Top10 조회 | 🍎 Bellman1  |            |
+|                   |    🕹️KaKao  | 🍃 MVC 강의re|  🍎Topo2   |    🍎Topo5   |             |🍃 Top10 TastCase|             |
 |                   |              |              |             |   🍎Tree1 |             |            |            |
 |                   |              |              |             |   🍎Greedy2  |             |            |            |
 |                   |              |              |             |             |             |            |            |
@@ -155,7 +155,10 @@
 |       |🍎Algorithm|Topo5|[🔗](https://github.com/minchjung/Algorithm/wiki/Topo5)|
 |       |🍎Algorithm|Tree1|[🔗](https://github.com/minchjung/Algorithm/wiki/Tree1)|
 |       |🍎Algorithm|Greedy2|[🔗](https://github.com/minchjung/Algorithm/wiki/Greedy02)|
-
+|July 16|🍃Spring|Top10 view||
+|       |🍃Spring|Test Case||
+|       |❤️System Design|Cache, LB||
+|       |🍎Algorithm|Bellman1|[🔗](https://github.com/minchjung/Algorithm/wiki/Bellman1)|
 
  </br>    
 
