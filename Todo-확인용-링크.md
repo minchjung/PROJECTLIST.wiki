@@ -18,4 +18,9 @@
 * [__Todo__ 추가: 운영체제 CH4](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)      
 
 ## Week2
-      
+#### 1. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)
+* [__Todo__ 메인 Spring 강의 정리3개](https://github.com/minchjung/SpringStudy/wiki/%EB%B9%88-%EB%93%B1%EB%A1%9D%EA%B3%BC-Scope)    
+#### 2. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)  
+* [__Todo__ 추가1](https://github.com/minchjung/Algorithm/wiki/Topo1)
+* [__Todo__ 추가2](https://github.com/minchjung/Algorithm/wiki/Topo3)
+* [__Todo__ 추가3](https://github.com/minchjung/Algorithm/wiki/Tree1)  
