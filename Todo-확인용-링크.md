@@ -1,4 +1,4 @@
-## Week1
+## Week1[~7/10]
    
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)    
 * [__Todo__ 추가: BOJ1](https://github.com/minchjung/Algorithm/wiki/DP)  
@@ -17,7 +17,7 @@
 #### 3. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)    
 * [__Todo__ 추가: 운영체제 CH4](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)      
 
-## Week2
+## Week2 [~7/17]
 #### 1. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)
 * [__Todo__ 메인 Spring 강의 정리3개](https://github.com/minchjung/SpringStudy/wiki/%EB%B9%88-%EB%93%B1%EB%A1%9D%EA%B3%BC-Scope)    
 #### 2. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)  
