@@ -81,14 +81,14 @@
 |                   |                |               |  __📚 OS_Ch4__  | 🍃추가 조회 기능|🍎BFS3    | | |
 |                   | | | | | | | |
 |[**Week3**](#Week3)| __12__       | __13__       | __14__      | __15__      | __16__      | __17__     | __18__     |
-|                   | 🍃Top10 조회| 🍃Top10 조회|🍃 MVC 강의re|   🍎Topo3   | 🍃 MVC 강의re | ❤️ System Design |            |            |
-|                   |    🍎Greedy |   🍎DP4     |  🍎Topo1    |    🍎Topo4   |🍃Top10 조회 | 🍎 Bellman1  |            |
-|                   |    🕹️KaKao  | 🍃 MVC 강의re|  🍎Topo2   |    🍎Topo5   |             |🍃 Top10 TastCase|             |
+|                   | 🍃Top10 조회| 🍃Top10 조회|🍃 MVC 강의re|   🍎Topo3   | 🍃 MVC 강의re | ❤️ System Design |      🍎 Dijkstra1       |            |
+|                   |    🍎Greedy |   🍎DP4     |  🍎Topo1    |    🍎Topo4   |🍃Top10 조회 | 🍎 Bellman1  |      🍎 Dijkstra2       |
+|                   |    🕹️KaKao  | 🍃 MVC 강의re|  🍎Topo2   |    🍎Topo5   |             |🍃 Top10 TastCase|      🍎 Dijkstra3        |
 |                   |              |              |             |   🍎Tree1 |             |            |            |
 |                   |              |              |             |   🍎Greedy2  |             |            |            |
 |                   |              |              |             |             |             |            |            |
 |[**Week4**](#Week4)| **19** | **20** | **21** | **22** | **23** | **24** | **25** |
-| | | | | | | | |
+|                      | |🍎 Dijkstra4 | | | | | |
 | | | | | | | | |
 | | | | | | | | |
 | | | | | | | | |
@@ -159,6 +159,17 @@
 |       |🍃Spring|Test Case||
 |       |❤️System Design|Cache, LB||
 |       |🍎Algorithm|Bellman1|[🔗](https://github.com/minchjung/Algorithm/wiki/Bellman1)|
+|July 17|🍃Spring|Top10 view||
+|       |🍎Algorithm|Bellman2|[🔗](https://github.com/minchjung/Algorithm/wiki/Bellman2)|
+|       |🍎Algorithm|KMP|[🔗](https://github.com/minchjung/Algorithm/wiki/KMP)|
+|July 18|🍃Spring|Top10 view||
+|       |🍎Algorithm|Bellman2|[🔗](https://github.com/minchjung/Algorithm/wiki/Bellman2)|
+|       |🍎Algorithm|Dijkstra1|[🔗](https://github.com/minchjung/Algorithm/wiki/Dijkstra1)|
+|       |🍎Algorithm|Dijkstra2|[🔗](https://github.com/minchjung/Algorithm/wiki/Dijkstra2)|
+|       |🍎Algorithm|Dijkstra3|[🔗](https://github.com/minchjung/Algorithm/wiki/Dijkstra3)|
+|July 20|🍎Algorithm|Dijkstra4|[🔗](https://github.com/minchjung/Algorithm/wiki/Dijkstra4)|
+
+
 
  </br>    
 
