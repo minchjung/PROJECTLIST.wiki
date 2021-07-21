@@ -36,9 +36,10 @@
 | 11. |**Backtracking**|⬜|⬜|⬜| 
 | 12. |**Simulation**|⬜|⬜|⬜| 
 | 13. |**Bellman Ford**|✅|⬜|⬜| 
-| 14. |**Topological Sort**|✅|✅|✅| 
-| 15. |**Topological Sort2**|✅|✅|⬜| 
-| 16. |**Tree**|✅|⬜|⬜| 
+| 14. |**Dijkstra**|✅|✅|✅| 
+| 15. |**Topological Sort**|✅|✅|✅| 
+| 16. |**Topological Sort2**|✅|✅|⬜| 
+| 17. |**Tree**|✅|⬜|⬜| 
 
 #### 2-01. 🍃 Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3| 
