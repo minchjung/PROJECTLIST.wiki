@@ -190,6 +190,6 @@
 #### 몸도 쑤신데 잠이라도 많이 자자 이제`
 #### 기회 -> 선택 -> 후회 -> do some go make another 선택 or you get more 후회
 #### you know that you always be shine for good in anyhow... at least you believe it ... at least you say it everyday 
-#### Time to say that magical word every morning !! hm.. every night maybe 
+#### Time to say those magical words every morning !! hm.. every night maybe 
  [__TOP__](#Work-to-Do)  
 [**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June-2021)  
