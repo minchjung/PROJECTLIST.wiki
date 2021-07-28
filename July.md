@@ -189,7 +189,7 @@
 #### 제발 프로젝트 단위는 뭐라도 있었으면 좋겠다... 없으면  알아서 내가 만들어야 의미가 생길것 같으다ㅠ 
 #### 몸도 쑤신데 잠이라도 많이 자자 이제`
 #### 기회 -> 선택 -> 후회 -> do some go make another 선택 or you get more 후회
-
+#### you know that you always be shine for good in anyhow... at least you believe it ... at least you say it everyday 
 
  [__TOP__](#Work-to-Do)  
 [**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June-2021)  
