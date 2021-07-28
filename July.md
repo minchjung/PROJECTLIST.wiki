@@ -177,6 +177,8 @@
 
 
  </br>    
-
+####  흐음.. 알고리즘이 제한 시간 과 메모리 제한 없이 풀려니 묘하다.. 
+#### 조건의 최대치, 최소치, 심지어 int,long,float의 구분 조차 없는 문제를 풀려니 뭔가 허~하다... ;; 
+#### 기본기 다지기라고 해도 뭔가 이상한 기분이 든다 ㅠㅠ 
  [__TOP__](#Work-to-Do)  
 [**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June-2021)  
