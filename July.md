@@ -180,4 +180,4 @@
  
 
  [__TOP__](#Work-to-Do)  
-[**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June-2021)  
+[**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June)  
