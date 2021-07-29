@@ -1,5 +1,5 @@
 ## Work to Do  
-[**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June-2021)  
+[**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June)  
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)    
 * [__Todo__ 추가: BOJ1](https://github.com/minchjung/Algorithm/wiki/DP)  
 * [__Todo__ 추가: BOJ2](https://github.com/minchjung/Algorithm/wiki/DP02)  
