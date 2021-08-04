@@ -4,8 +4,8 @@
 #### 3. 📱 System Design       
 #### 4. ⚡ React    
 #### 5. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)    
-#### 🎈 [**June**](https://github.com/minchjung/PROJECTLIST/wiki/June)   
-🎈 [**July**](https://github.com/minchjung/PROJECTLIST/wiki/July)      
+#### 🎈 [**June 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/June)   
+🎈 [**July 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/July)      
 
 ## Work Track 
 |No.|Contents|Status|Link|Progress|  
