@@ -1,21 +1,21 @@
 ## Work to Do  
 [**Prev Month 👈**](https://github.com/minchjung/PROJECTLIST/wiki/June)  
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)    
-* [__Todo__ 추가: BOJ1](https://github.com/minchjung/Algorithm/wiki/DP)  
-* [__Todo__ 추가: BOJ2](https://github.com/minchjung/Algorithm/wiki/DP02)  
-* [__Todo__ 추가: BOJ3](https://github.com/minchjung/Algorithm/wiki/DP03)  
-* [__Todo__ 추가: BOJ4](https://github.com/minchjung/Algorithm/wiki/BFS03)  
-* [__Todo__ 추가: BOJ5](https://github.com/minchjung/Algorithm/wiki/Greedy02)  
-* [__ToDO__ extra: Programmers1](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_01/py.py)  
-* [__ToDO__ extra: Programmers2](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_02/py.py)  
-* [__ToDO__ extra: Programmers3 미해결](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_03/py.py)  
+~~* [__Todo__ 추가: BOJ1](https://github.com/minchjung/Algorithm/wiki/DP)~~  
+~~* [__Todo__ 추가: BOJ2](https://github.com/minchjung/Algorithm/wiki/DP02)~~  
+~~* [__Todo__ 추가: BOJ3](https://github.com/minchjung/Algorithm/wiki/DP03)~~  
+~~* [__Todo__ 추가: BOJ4](https://github.com/minchjung/Algorithm/wiki/BFS03)~~  
+~~* [__Todo__ 추가: BOJ5](https://github.com/minchjung/Algorithm/wiki/Greedy02)~~  
+~~* [__ToDO__ extra: Programmers1](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_01/py.py)~~  
+~~* [__ToDO__ extra: Programmers2](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_02/py.py)~~  
+~~* [__ToDO__ extra: Programmers3 미해결](https://github.com/minchjung/Algorithm/blob/main/Programmers_Kakao2021_Intership_03/py.py)~~  
 
 
 #### 2. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)
-* [__Todo__ 메인1 :Spring 기능 추가 조회 TDD](https://github.com/minchjung/SpringStudy/wiki/Entity-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)    
-* [__Todo__ 메인2 :ReponseEntity](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity(SubTask01))         
+~~* [__Todo__ 메인1 :Spring 기능 추가 조회 TDD](https://github.com/minchjung/SpringStudy/wiki/Entity-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80)~~    
+~~* [__Todo__ 메인2 :ReponseEntity](https://github.com/minchjung/SpringStudy/wiki/ResponseEntity(SubTask01))~~        
 #### 3-01. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)    
-* [__Todo__ 추가: 운영체제 CH4](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)      
+~~* [__Todo__ 추가: 운영체제 CH4](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)~~      
 #### 3-02. 📚 System Design     
 #### 4. ~~⚡ ReactiveX~~  👈 React
 #### 5. ~~🎯 New Project  👈 __GOZLOCK__~~ Javascript && LinuxOS
@@ -35,13 +35,11 @@
 | 7. | **String-Sorting**|✅|✅|⬜|
 | 9. |**DP**|✅|✅|✅| 
 | 10. |**DP more**|✅|⬜|⬜|
-| 11. |**Backtracking**|⬜|⬜|⬜| 
-| 12. |**Simulation**|⬜|⬜|⬜| 
-| 13. |**Bellman Ford**|✅|⬜|⬜| 
-| 14. |**Dijkstra**|✅|✅|✅| 
-| 15. |**Topological Sort**|✅|✅|✅| 
-| 16. |**Topological Sort2**|✅|✅|⬜| 
-| 17. |**Tree**|✅|⬜|⬜| 
+| 11. |**Bellman Ford**|✅|✅|⬜| 
+| 12. |**Dijkstra**|✅|✅|✅| 
+| 13. |**Topological Sort**|✅|✅|✅| 
+| 14. |**Topological Sort2**|✅|✅|⬜| 
+| 15. |**Tree**|✅|⬜|⬜| 
 
 #### 2-01. 🍃 Spring [🔗](https://github.com/minchjung/SpringStudy/wiki/%EB%AA%A9%EC%B0%A8)
 |No.|Contents|Step1|Step2|Step3| 
@@ -50,7 +48,7 @@
 | 2. | **버그 수정**|✅|✅|✅|
 | 3. | **추가 조회**|✅|✅|✅|
 | 4. | **Entity column Top10 조회**|✅|✅|✅|
-| 5. | **REVIEW**|✅|⬜|⬜|
+| 5. | **REVIEW**|✅|✅|✅|
 
 #### 2-02. 🍃 Spring Sub-Task   
 |No.|Contents|Step1|Step2|Step3| 
