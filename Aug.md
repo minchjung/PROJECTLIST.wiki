@@ -1,7 +1,7 @@
 ## Work to do  
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)   
 #### 2. 📚 OS [🔗](https://github.com/minchjung/CsStudy/wiki)      
-#### 3. 📱 System Design       
+#### 3. 📱 System Design [🔗](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)         
 #### 4. ⚡ React    
 #### 5. 🚀 WEB(JS,CSS) [🔗](https://github.com/minchjung/SpringStudy/wiki)  
 #### 🎈 [**June 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/June)   
