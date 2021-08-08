@@ -1,6 +1,6 @@
 ## Work to do  
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)   
-#### 2. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)      
+#### 2. 📚 OS[🔗](https://github.com/minchjung/CsStudy/wiki)      
 #### 3. 📱 System Design       
 #### 4. ⚡ React    
 #### 5. 🚀 WEB(JS,CSS) [🔗](https://github.com/minchjung/SpringStudy/wiki)  
