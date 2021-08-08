@@ -15,8 +15,8 @@
 |  | 🍎Array_JS| 🚀Selector| 🚀Closure| 🚀Spread| 🚀Rest| 🚀DOM| 📱DB|
 |  |📚 CH5_01 | 🍎OBJ_JS| 🚀Scope|⚡JSX|⚡States|📚 CH5_02 |📚CH5_03 |  
 |[**Week2**](#Week2)| __8__|  __9__ | __10__  | __11__  | __12__ | __13__ | __14__|
-|  | ⚡Props|  |  |  |  |  | |  
-|   |🍎Algorithm All _done|
+|  | ⚡Props| 📱Cache|  |  |  |  | |  
+|   |🍎Algorithm All _done|📱Load Balancer|
 
 
 ## Weekly Reflection
