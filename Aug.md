@@ -22,7 +22,6 @@
 ## Weekly Reflection
 |No.|🍎|🚀|📚|📱|
 |:--:|:---:|:---:|:---:|:--:|
-|Week1|OBJ & Array| 🚀JS-Obj|[OS-Ch5](https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)|SystemDesign|
-||| [🚀JS-DOM](https://github.com/minchjung/Web/wiki/DOM)|
+|Week1|OBJ & Array| [🚀JS-DOM](https://github.com/minchjung/Web/wiki/DOM)|[OS-Ch5](https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)|SystemDesign|
 
 [__TOP__](#Work-to-Do)  
