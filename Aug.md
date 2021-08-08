@@ -3,8 +3,7 @@
 #### 2. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)      
 #### 3. 📱 System Design       
 #### 4. ⚡ React    
-#### 5. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)  
-#### 6. 🚀 WEB(JS,CSS) [🔗](https://github.com/minchjung/SpringStudy/wiki)  
+#### 5. 🚀 WEB(JS,CSS) [🔗](https://github.com/minchjung/SpringStudy/wiki)  
 #### 🎈 [**June 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/June)   
 🎈 [**July 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/July)      
 
