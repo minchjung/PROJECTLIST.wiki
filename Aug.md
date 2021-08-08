@@ -18,7 +18,7 @@
 |  | ⚡Props|  |  |  |  |  | |  
 |   |🍎Algorithm All _done|
 
-[__TOP__](#Work-to-Do) 
+
 ## Weekly Reflection
 |No.|🍎|🚀|📚|📱|
 |:--:|:---:|:---:|:---:|:--:|
