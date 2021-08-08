@@ -3,7 +3,8 @@
 #### 2. 📚 OS Study by Book [🔗](https://github.com/minchjung/CsStudy/wiki)      
 #### 3. 📱 System Design       
 #### 4. ⚡ React    
-#### 5. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)    
+#### 5. 🍃 Spring Study [🔗](https://github.com/minchjung/SpringStudy/wiki)  
+#### 6. 🚀 WEB(JS,CSS) [🔗](https://github.com/minchjung/SpringStudy/wiki)  
 #### 🎈 [**June 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/June)   
 🎈 [**July 🔗**](https://github.com/minchjung/PROJECTLIST/wiki/July)      
 
@@ -29,14 +30,24 @@
 | Aug                |   Sun     |  Mon       |       Tue    |     Wed       |       Thu       |        Fri       |        Sat         |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |[**Week1**](#Week1)|   __1__   |      __2__     |     __3__     |      __4__      |       __5__       |       __6__      |   __7__   |
+|  | 🍎| 🚀| 🚀| 🚀| 🚀| 🚀| 📱|
+|  | | 🍎|🍎| ⚡| ⚡|📚 |📚 |  
+|[**Week2**](#Week2)| __8__|  __9__ | __10__  | __11__  | __12__ | __13__ | __14__|
+|  | ⚡|  |  |  |  |  | |  
 
 <br></br>   
 [__TOP__](#Work-to-Do) 
 ## Weekly
 #### Week1   
-|Date.|ToDo|Contents|Link|
-|:---:|:---:|:---:|:---:|
-|1| 🍎Algorithm|Greedy01|[🔗 ](https://github.com/minchjung/Algorithm/wiki/Greedy)|
+|Sect|Contents|Link|
+|:---:|:---:|:---:|
+|🍎| OBJ & Array||
+|🚀| JS-Object||
+|🚀| JS-Scope||
+|🚀| JS-Spread||
+|🚀| JS-Rest||
+|🚀| JS-DOM|[🔗](https://github.com/minchjung/Web/wiki/DOM)|
+|📚|OS-Ch5|[🔗](https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)| 
  <br></br>  
     
  [__TOP__](#Work-to-Do)  
