@@ -16,7 +16,7 @@
 |  |📚 CH5_01 | 🍎OBJ_JS| 🚀Scope|⚡JSX|⚡States|📚 CH5_02 |📚CH5_03 |  
 |[**Week2**](#Week2)| __8__|  __9__ | __10__  | __11__  | __12__ | __13__ | __14__|
 |  | ⚡Props|  🚀DOM  |  |  |  |  | |  
-|   |🍎Algorithm All _done|📱Load Balancer|
+|   |🍎Algorithm All _done|📱Load Balancer|📱HTTP|
 |    | 📱Cache               |📱RESTful API|
 
 ## Weekly Reflection
