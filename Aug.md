@@ -17,7 +17,8 @@
 |[**Week2**](#Week2)| __8__|  __9__ | __10__  | __11__  | __12__ | __13__ | __14__|
 |  | ⚡Props|  🚀DOM  |  |  |  |  | |  
 |   |🍎Algorithm All _done|📱Load Balancer|📱HTTP|
-|    | 📱Cache               |📱RESTful API|
+|    | 📱Cache               |📱RESTful API|🚀고차함수|
+|    |                    |         |  📱Tiers   |
 
 ## Weekly Reflection
 |No.|🍎|🚀|📚|📱|
