@@ -1,3 +1,4 @@
+🇰🇷 
 ## Work to do  
 #### 1. 🍎 Algorithm [🔗](https://github.com/minchjung/Algorithm)   
 #### 2. 📚 OS [🔗](https://github.com/minchjung/CsStudy/wiki)      
