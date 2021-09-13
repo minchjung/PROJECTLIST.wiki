@@ -28,6 +28,7 @@
 📱 Web Server Architecture  - Review         
 📱 Web Server & App Server -Review       
 📱 HTTP & REST API - by Course Work   
+📱 Netflex Server Architecture01       
 
 
 🍎 Graph - Tree          
@@ -60,7 +61,7 @@
 🍎 Insertion Sort    
 📱 Sharding - Review  
 📱 Map Reducer - Review      
-📱 Netflex Server Architecture     
+📱 Netflex Server Architecture02     
 
 ## Week3 
 [⚡Effect Hook](https://github.com/minchjung/JS-Pract/blob/main/React_useEffect_UseState_StateHook_flightClient/pages/Main.js)  
