@@ -51,8 +51,10 @@
 [:minidisc: NodeJs Server by HTTP](https://github.com/minchjung/JS-Pract/blob/main/server_by_http/server/basic-server.js)    
 [:minidisc: NodeJs Server by Express](https://github.com/minchjung/JS-Pract/blob/main/server_by_http/server_by_express/server/basic-server.js)   
 [:minidisc: NodeJs Server Ex01_states Air line](https://github.com/minchjung/JS-Pract/tree/main/server_express_statesAirLine/statesairline)   
- 
 
+[📚 프로세스 동기화 ]((https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94) 
+)      
+📚 임계구역
      
 🍎 Graph - Tree BFS     
 🍎 Insertion Sort    
