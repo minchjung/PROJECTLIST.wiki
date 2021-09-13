@@ -7,11 +7,10 @@
 #### 6. :recycle: Redux
 
 ## Week1  
-#### React Async Work ( by course work )
 [⚡ Higher order functionality work](https://github.com/minchjung/JS-Pract/tree/main/inner_higher_order_functions)       
 [⚡ Async - fs module ](https://github.com/minchjung/JS-Pract/tree/main/Asnchronized_promise_fetch_await)  
 [⚡ Async - promise, fetch](https://github.com/minchjung/JS-Pract/tree/main/Asnchronized_promise_fetch_await)    
-#### Back Tracking (re try them all) 
+
 🍎[BaclTracking01 BOJ 15649](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking01/py.py)   
 🍎[BaclTracking02 BOJ 15650](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking02/800BackTracking%5BS3%5D15650%20.py)   
 🍎[BaclTracking03 BOJ 15651](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking03/800BackTracking%5BS3%5D15651%20.py)  
@@ -22,7 +21,7 @@
 🍎[BaclTracking08 BOJ 9663](https://github.com/minchjung/Algorithm/blob/main/DS3_830BackTracking09/830BackTracking%5BG5%5D9663_N-Queen.py)  
 🍎[BaclTracking09 BOJ 2580](https://github.com/minchjung/Algorithm/blob/main/830_backTracking10_2580.py)   
 
-#### System Design Review and Basic of HTTP [🔗](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)
+[Link1 🔗](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)[Link2 🔗](https://github.com/minchjung/SystemDesign/wiki/Software-Architecture)[Link3 🔗](https://github.com/minchjung/SystemDesign/wiki/HTTP)[Link4 🔗](https://github.com/minchjung/SystemDesign/wiki/Web-Architecture)  
 📱 Cache & CDN  
 📱 Leader election & Hashing  
 📱 Polling & Streaming - Review     
@@ -30,7 +29,7 @@
 📱 Web Server & App Server -Review       
 📱 HTTP & REST API - by Course Work   
 
-#### Algorithm By Course Work 
+
 🍎 Graph - Tree          
 🍎 DFS - TreeDFS   
 🍎 DP (tiling)    
