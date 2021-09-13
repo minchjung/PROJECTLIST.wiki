@@ -16,11 +16,13 @@
 |  | 🍎Array_JS| 🚀Selector| 🚀Closure| 🚀Spread| 🚀Rest| 🚀DOM| 📱DB|
 |  |📚 CH5_01 | 🍎OBJ_JS| 🚀Scope|⚡JSX|⚡States|📚 CH5_02 |📚CH5_03 |  
 |[**Week2**](#Week2)| __8__|  __9__ | __10__  | __11__  | __12__ | __13__ | __14__|
-|  | ⚡Props|  🚀DOM  | 📱Tiers   |    |  |  | |  
-|   |🍎Algorithm All _done|📱Load Balancer|📱HTTP|
-|    | 📱Cache               |📱RESTful API|🚀고차함수|
-|    |                    |         |   |
-
+|  | ⚡Props|  🚀DOM  | 📱Tiers   |  ⚡ React   | ⚡ React  | ⚡ React  | 🍎Algorithm |  
+|   |🍎Algorithm All _done|📱Load Balancer|📱HTTP| 📱HTTP| 📱SW Architec | 📱Web Architec|📚 CH5_04|
+|    | 📱Cache               |📱RESTful API|🚀고차함수| | 📚 CH5_02 | ||    |                    |        |   |
+|[**Week3**](#Week3)| __15__|  __16__ | __17__  | __18__  | __19__ | __20__ | __21__|
+| | ⚡React| ⚡React| ⚡React|HA|🚀고차함수| 📱AICD|📱RESTful API|📱RESTful API|
+| | 🚀JS_DOM| 🚀DOM|🚀고차함수|📚 CH5_05|📚 CH6_01|📚CH6_02|📚CH6_04|
+| | 🍎Algorithm | |🍎Algorithm|  | |🍎Algorithm|🍎Algorithm|
 ## Weekly Reflection
 |No.|🍎|🚀|📚|📱|
 |:--:|:---:|:---:|:---:|:--:|
