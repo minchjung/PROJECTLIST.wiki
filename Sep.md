@@ -3,7 +3,8 @@
 #### 2. 📚 OS [🔗](https://github.com/minchjung/CsStudy/wiki)      
 #### 3. 📱 System Design [🔗](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)         
 #### 4. ⚡ React & JS   
-#### 5. :minidisc: NodeJs 
+#### 5. :minidisc: NodeJs -Express 
+#### 6. :recycle: Redux
 
 ## Week1  
 #### React Async Work ( by course work )
