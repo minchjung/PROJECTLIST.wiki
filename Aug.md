@@ -23,10 +23,15 @@
 | | ⚡React| ⚡React| ⚡React|HA|🚀고차함수| 📱AICD|📱RESTful API|📱RESTful API|
 | | 🚀JS_DOM| 🚀DOM|🚀고차함수|📚 CH5_05|📚 CH6_01|📚CH6_02|📚CH6_04|
 | | 🍎Algorithm | |🍎Algorithm|  | |🍎Algorithm|🍎Algorithm|
+|[**Week4**](#Week4)| __23__|  __24__ | __25__  | __26__  | __27__ | __28__ | __29__|
+| |📚 CH6_05 | 🍎BackTrack| 🍎Tree|🍎Graph|🍎Graph| 🍎BackTrack|🍎BackTrack|🍎BackTrack|
+| | 📱P2P| 🚀Recursion|🚀JSON.Stringify|🍎BackTrack|📱Sub-Pub|📚CH6_06|🍎Algorithm|
+| | 📱Polling | ||  | ||🍎Algorithm|| 📱AICD| |||
+
 ## Weekly Reflection
 |No.|🍎|🚀|📚|📱|
 |:--:|:---:|:---:|:---:|:--:|
 |Week1|  OBJ  |   [DOM](https://github.com/minchjung/WebDesign/wiki/DOM)  |  [OS-Ch5](https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)  |  [Cache](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)  |
 |Week2|   |  [DOM](https://github.com/minchjung/WebDesign/wiki/DOM) |   | [Load Balancer](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer) |
 |   |   |  [고차함수](https://github.com/minchjung/WebDesign/wiki/Reduce)   |
-[__TOP__](#Work-to-Do)  
+[__TOP__](#Work-to-Do)
