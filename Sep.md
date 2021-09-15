@@ -21,7 +21,7 @@
 🍎[BaclTracking08 BOJ 9663](https://github.com/minchjung/Algorithm/blob/main/DS3_830BackTracking09/830BackTracking%5BG5%5D9663_N-Queen.py)  
 🍎[BaclTracking09 BOJ 2580](https://github.com/minchjung/Algorithm/blob/main/830_backTracking10_2580.py)   
 
-[Link1 🔗](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)[Link2 🔗](https://github.com/minchjung/SystemDesign/wiki/Software-Architecture)[Link3 🔗](https://github.com/minchjung/SystemDesign/wiki/HTTP)[Link4 🔗](https://github.com/minchjung/SystemDesign/wiki/Web-Architecture)  
+[:point_down:  Link1 🔗](https://github.com/minchjung/CSstudy/wiki/%5BSystemDesign%5DCache-&-Load-Balancer)[Link2 🔗](https://github.com/minchjung/SystemDesign/wiki/Software-Architecture)[Link3 🔗](https://github.com/minchjung/SystemDesign/wiki/HTTP)[Link4 🔗:point_down: ](https://github.com/minchjung/SystemDesign/wiki/Web-Architecture)  
 📱 Cache & CDN  
 📱 Leader election & Hashing  
 📱 Polling & Streaming - Review     
@@ -65,7 +65,7 @@
 
 ## Week3 
 [⚡Effect Hook](https://github.com/minchjung/JS-Pract/blob/main/React_useEffect_UseState_StateHook_flightClient/pages/Main.js)  
-[⚡Use Effect](https://github.com/minchjung/JS-Pract/tree/main/React_useEffect_UseState_StateHook_flightClient/pages)    
-[⚡Use Ref](https://github.com/minchjung/JS-Pract/tree/main/react_w_styled_component/src/components/BareMinimumRequirements) 
+[⚡Use Effect](https://github.com/minchjung/JS-Pract/tree/main/React_useEffect_UseState_StateHook_flightClient/pages)      
+[⚡Use Ref](https://github.com/minchjung/JS-Pract/tree/main/react_w_styled_component/src/components/BareMinimumRequirements)   
 [⚡Style Book](https://github.com/minchjung/JS-Pract/blob/main/react_w_styled_component/src/components/AdvancedChallenges/ClickToEdit.js)  
  
