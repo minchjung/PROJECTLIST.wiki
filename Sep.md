@@ -65,3 +65,7 @@
 
 ## Week3 
 [⚡Effect Hook](https://github.com/minchjung/JS-Pract/blob/main/React_useEffect_UseState_StateHook_flightClient/pages/Main.js)  
+[⚡Use Effect](https://github.com/minchjung/JS-Pract/tree/main/React_useEffect_UseState_StateHook_flightClient/pages)    
+[⚡Use Ref](https://github.com/minchjung/JS-Pract/tree/main/react_w_styled_component/src/components/BareMinimumRequirements) 
+[⚡Style Book](https://github.com/minchjung/JS-Pract/blob/main/react_w_styled_component/src/components/AdvancedChallenges/ClickToEdit.js)  
+ 
