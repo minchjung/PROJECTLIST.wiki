@@ -48,7 +48,9 @@
 [🍎BinarySearch BOJ 10816](https://github.com/minchjung/Algorithm/wiki/BinarySearch04)  
 
 [⚡Effect Hook](https://github.com/minchjung/JS-Pract/blob/main/React_useEffect_UseState_StateHook_flightClient/pages/Main.js)  
-[⚡Effect Hook](https://github.com/minchjung/JS-Pract/blob/main/React_useEffect_UseState_StateHook_flightClient/pages/component/Search.js)  
+[⚡Effect Hook](https://github.com/minchjung/JS-Pract/blob/main/React_useEffect_UseState_StateHook_flightClient/pages/component/Search.js)
+[⚡Use Effect](https://github.com/minchjung/JS-Pract/tree/main/React_useEffect_UseState_StateHook_flightClient/pages)      
+ 
 [:minidisc: NodeJs Server by HTTP](https://github.com/minchjung/JS-Pract/blob/main/server_by_http/server/basic-server.js)    
 [:minidisc: NodeJs Server by Express](https://github.com/minchjung/JS-Pract/blob/main/server_by_http/server_by_express/server/basic-server.js)   
 [:minidisc: NodeJs Server Ex01_states Air line](https://github.com/minchjung/JS-Pract/tree/main/server_express_statesAirLine/statesairline)   
