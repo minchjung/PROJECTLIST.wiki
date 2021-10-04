@@ -73,9 +73,9 @@
 ## Week4 
 [⚡Redux](https://github.com/minchjung/react-redux-practice)  
 [⚡Redux-middleware-thunk](https://github.com/minchjung/react-redux-practice/tree/main/client-by-react-w-redux)   
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash02)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Sorting-etc01)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Sorting-etc02)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Sorting-etc03)  
+[🍎Hashing1](https://github.com/minchjung/Algorithm/wiki/Hash)  
+[🍎Hashing2](https://github.com/minchjung/Algorithm/wiki/Hash02)  
+[🍎Hashing3](https://github.com/minchjung/Algorithm/wiki/Sorting-etc01)  
+[🍎Hashing4](https://github.com/minchjung/Algorithm/wiki/Sorting-etc02)  
+[🍎Hashing5](https://github.com/minchjung/Algorithm/wiki/Sorting-etc03)  
   
