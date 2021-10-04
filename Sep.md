@@ -70,4 +70,12 @@
 [⚡Use Effect](https://github.com/minchjung/JS-Pract/tree/main/React_useEffect_UseState_StateHook_flightClient/pages)      
 [⚡Use Ref](https://github.com/minchjung/JS-Pract/tree/main/react_w_styled_component/src/components/BareMinimumRequirements)   
 [⚡Style Book](https://github.com/minchjung/JS-Pract/blob/main/react_w_styled_component/src/components/AdvancedChallenges/ClickToEdit.js)  
- 
+## Week4 
+[⚡Redux](https://github.com/minchjung/react-redux-practice)  
+[⚡Redux-middleware-thunk](https://github.com/minchjung/react-redux-practice/tree/main/client-by-react-w-redux)   
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash02)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash03)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash04)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash05)  
+  
