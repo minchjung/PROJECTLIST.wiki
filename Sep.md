@@ -75,7 +75,7 @@
 [⚡Redux-middleware-thunk](https://github.com/minchjung/react-redux-practice/tree/main/client-by-react-w-redux)   
 [🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash)  
 [🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash02)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash03)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash04)  
-[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Hash05)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Sorting-etc01)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Sorting-etc02)  
+[🍎Hashing](https://github.com/minchjung/Algorithm/wiki/Sorting-etc03)  
   
