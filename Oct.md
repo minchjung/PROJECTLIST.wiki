@@ -9,7 +9,7 @@
 ## Week1  
 :one: 행렬(NxM) 90도xN 회전:star2: 　　　:two: 행렬(NxM) 테두리 회전 (재귀) :star2: [:link:](https://github.com/minchjung/algorithm_js)   
 :three: 기수 정렬 :star2: 　　　　　　　　　:four: 연속된 부분 배열 탐색 (최대합-dp) :star2:  
-:five: [사칙 연산 최소 값(dp):warning:](https://github.com/minchjung/Algorithm/wiki/Test_set01) 　　:six: 맵 최단거리     
+:five: [사칙 연산 최소 값(dp):warning:](https://github.com/minchjung/Algorithm/wiki/Test_set01) 　　　　:six: 맵 최단거리     
 :seven: 구현, 정렬 　　　　　　　　　　:eight: key :val Hash, Sorting :star:   
 :nine: : dijkstra 최단 거리 (모집 탐색) :star2:   
 
