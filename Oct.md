@@ -1,10 +1,12 @@
+## Categories 
+:apple: [Algorithm](https://github.com/minchjung/algorithm)    
+:apple: [Algorithm by JS](https://github.com/minchjung/algorithm_js)     
+:apple: [Test Set1](https://github.com/minchjung/Algorithm/wiki/Test_set01)    
+:apple: [Test Set2](https://github.com/minchjung/Algorithm/wiki/Test_set02)     
+:computer: [Linux]()     
+:blue_book: [OS]()    
+
 ## Week1  
-### Categories 
-:black_circle: [Algorithm by JS](https://github.com/minchjung/algorithm_js)   
-:black_circle: [Test Set1](https://github.com/minchjung/Algorithm/wiki/Test_set01)  
-:black_circle: [Test Set2](https://github.com/minchjung/Algorithm/wiki/Test_set02)   
-  
-### List
 :one: 행렬(NxM) 90도xN 회전:star2: 　　　:two: 행렬(NxM) 테두리 회전 (재귀) :star2: [:link:](https://github.com/minchjung/algorithm_js)   
 :three: 기수 정렬 :star2: 　　　　　　　　　:four: 연속된 부분 배열 탐색 (최대합-dp) :star2:  
 :five: 사칙 연산 최소 값(dp) :star2: [:warning:](https://github.com/minchjung/Algorithm/wiki/Test_set02) 　　:six: 맵 최단거리     
