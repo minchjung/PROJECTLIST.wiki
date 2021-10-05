@@ -16,4 +16,6 @@
 :apple: dijkstra 최단 거리 (모집 탐색) :star2:   
 
 ## Week2 
-:one: Linux 권한설정 
+:one: Linux 권한설정  
+:two: Linux 환경설정  
+
