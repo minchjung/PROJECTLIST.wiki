@@ -15,3 +15,5 @@
 :apple: key :val Hash, Sorting :star:   
 :apple: dijkstra 최단 거리 (모집 탐색) :star2:   
 
+## Week2 
+:one: Linux 권한설정 
