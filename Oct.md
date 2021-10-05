@@ -11,10 +11,10 @@
 :three: 기수 정렬 :star2: 　　　　　　　　　:four: 연속된 부분 배열 탐색 (최대합-dp) :star2:  
 :five: [사칙 연산 최소 값(dp):warning:](https://github.com/minchjung/Algorithm/wiki/Test_set01) 　　　　:six: 맵 최단거리     
 :seven: 구현, 정렬 　　　　　　　　　　:eight: key :val Hash, Sorting :star:   
-:nine: : dijkstra 최단 거리 (모집 탐색) :star2:   
+:nine: dijkstra 최단 거리 (모집 탐색) :star2:   
 
 ## Week2 
 :one: [Linux 권한설정](https://github.com/minchjung/CSstudy/wiki/Linux-02.-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95)　　　　:two: [Linux 환경설정](https://github.com/minchjung/CSstudy/wiki/Linux-03-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)    
 :three: [Matrix테두리회전 re](https://github.com/minchjung/algorithm_js)　　:four: [DP Knapsack](https://github.com/minchjung/Algorithm/wiki/DP)      
-:five:[연속 구간 중복체크 -dp](https://tech.kakao.com/2021/01/25/2021-kakao-recruitment-round-1/)  
+:five: [연속 구간 중복체크 -dp](https://tech.kakao.com/2021/01/25/2021-kakao-recruitment-round-1/)  
 
