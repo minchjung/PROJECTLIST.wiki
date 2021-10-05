@@ -7,11 +7,11 @@
 :blue_book: [OS](https://github.com/minchjung/CSstudy/wiki)    
 
 ## Week1  
-:one: 행렬(NxM) 90도xN 회전:star2: 　　　:two: 행렬(NxM) 테두리 회전 (재귀) :star2: [:link:](https://github.com/minchjung/algorithm_js)   
-:three: 기수 정렬 :star2: 　　　　　　　　　:four: 연속된 부분 배열 탐색 (최대합-dp) :star2:  
+:one: [행렬(NxM) 90도xN 회전:star2:](https://github.com/minchjung/algorithm_js) 　　　:two: [행렬(NxM) 테두리 회전 (재귀) :star2:](https://github.com/minchjung/algorithm_js)   
+:three: [기수 정렬 :star2:](https://github.com/minchjung/algorithm_js) 　　　　　　　　　:four: [연속된 부분 배열 탐색 (최대합-dp) :star2:](https://github.com/minchjung/algorithm_js)  
 :five: [사칙 연산 최소 값(dp):warning:](https://github.com/minchjung/Algorithm/wiki/Test_set01) 　　　　:six: 맵 최단거리     
 :seven: 구현, 정렬 　　　　　　　　　　:eight: key :val Hash, Sorting :star:   
-:nine: dijkstra 최단 거리 (모집 탐색) :star2:   
+:nine: [dijkstra 최단 거리 (모집 탐색) :star2:](https://github.com/minchjung/Algorithm/wiki/Test_set02)     
 
 ## Week2 
 :one: [Linux 권한설정](https://github.com/minchjung/CSstudy/wiki/Linux-02.-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95)　　　　:two: [Linux 환경설정](https://github.com/minchjung/CSstudy/wiki/Linux-03-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)    
