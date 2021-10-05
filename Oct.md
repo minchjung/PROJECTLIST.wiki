@@ -18,4 +18,5 @@
 ## Week2 
 :one: [Linux 권한설정](https://github.com/minchjung/CSstudy/wiki/Linux-02.-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95)    
 :two: [Linux 환경설정](https://github.com/minchjung/CSstudy/wiki/Linux-03-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)    
-
+:apple: 행렬 테두리 회전 Retry(https://github.com/minchjung/algorithm_js)     
+:apple: DP[Knapsack](https://github.com/minchjung/Algorithm/wiki/DP)      
