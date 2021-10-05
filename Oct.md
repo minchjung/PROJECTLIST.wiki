@@ -3,8 +3,8 @@
 :apple: [Algorithm by JS](https://github.com/minchjung/algorithm_js)     
 :apple: [Test Set1](https://github.com/minchjung/Algorithm/wiki/Test_set01)    
 :apple: [Test Set2](https://github.com/minchjung/Algorithm/wiki/Test_set02)     
-:computer: [Linux]()     
-:blue_book: [OS]()    
+:computer: [Linux](https://github.com/minchjung/CSstudy/wiki)     
+:blue_book: [OS](https://github.com/minchjung/CSstudy/wiki)    
 
 ## Week1  
 :one: 행렬(NxM) 90도xN 회전:star2: 　　　:two: 행렬(NxM) 테두리 회전 (재귀) :star2: [:link:](https://github.com/minchjung/algorithm_js)   
