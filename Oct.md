@@ -17,6 +17,11 @@
 :one: [Linux 권한설정](https://github.com/minchjung/CSstudy/wiki/Linux-02.-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95)　　　　:two: [Linux 환경설정](https://github.com/minchjung/CSstudy/wiki/Linux-03-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)    
 :three: [Matrix테두리회전 re](https://github.com/minchjung/algorithm_js)　　:four: [DP Knapsack](https://github.com/minchjung/Algorithm/wiki/DP)      
 :five: [연속 구간 중복체크 -dp](https://tech.kakao.com/2021/01/25/2021-kakao-recruitment-round-1/) 　:six:기수정렬 re  
-:seven: Greedy  
-
+:seven: Greedy    
+:eight: BackTrack     
+[:link: 1. 순열](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking01/py.py)    
+[:link: 2. 중복순열](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking03/800BackTracking%5BS3%5D15651%20.py)      
+[:link: 3. 조합](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking02/800BackTracking%5BS3%5D15650%20.py)    
+[:link: 4. 부분집합(멱집합)]()  
+[:link: 5. 연속된 부분집합(멱집합+하위_순열)]()   
 
