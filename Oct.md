@@ -24,4 +24,5 @@
 [:link: 3. 조합](https://github.com/minchjung/Algorithm/blob/main/DS3_800BackTracking02/800BackTracking%5BS3%5D15650%20.py)    
 [:link: 4. 부분집합(멱집합)]()  
 [:link: 5. 연속된 부분집합(멱집합+하위_순열)]()   
-
+:nine: [SQL](https://github.com/minchjung/Sql/blob/master/mySQL_OR_mySQL_server/median.sql)   
+:keycap_ten: [Min_cost & dist](https://github.com/minchjung/algorithm_js)    
