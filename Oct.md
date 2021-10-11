@@ -26,3 +26,8 @@
 [:link: 5. 연속된 부분집합(멱집합+하위_순열)]()   
 :nine: [SQL](https://github.com/minchjung/Sql/blob/master/mySQL_OR_mySQL_server/median.sql)   
 :keycap_ten: [Min_cost & dist](https://github.com/minchjung/algorithm_js)    
+## Week3 
+:one: HeapSort, Max, Min Heap
+:two: Segment Tree 
+:three: SQL, COUNT, Group By, Join, PSMT to EXECUTE STMT 
+:four: Ubuntu MySQL 설정 with NodeJS
