@@ -31,3 +31,5 @@
 :two: Segment Tree   
 :three: SQL, COUNT, Group By, Join, PSMT to EXECUTE STMT   
 :four: Ubuntu MySQL 설정 with NodeJS  
+:red_square: [1ST Sprint Task](https://github.com/minchjung/im-sprint-learn-sql)    
+:red_square: [1st Sprint Ref](https://github.com/codestates/im-sprint-learn-sql-reference)    
