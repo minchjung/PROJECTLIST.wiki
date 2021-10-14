@@ -33,4 +33,8 @@
 :four: Ubuntu MySQL 설정 with NodeJS  
 :red_square: [1ST Sprint Task](https://github.com/minchjung/im-sprint-learn-sql)    
 :red_square: [1st Sprint Ref](https://github.com/codestates/im-sprint-learn-sql-reference)    
-:four: [Calendar Refactoring](https://github.com/minchjung/Calendar)  
+:four: [Calendar Refactoring](https://github.com/minchjung/Calendar)   
+:six: Node.js - mysql   
+:abacus: `connection.query(1.query, 2.optional[params], 3.query-handling-callback)`   
+ㅤ➊ Bulk Insert using [params] : params = [ [...1Set of Values], [...2Set of Values], [...3set of Values],...]     
+ㅤ➋ query-handling-callback  
