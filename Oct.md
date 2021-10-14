@@ -34,6 +34,6 @@
 :red_square: [1ST Sprint Task](https://github.com/minchjung/im-sprint-learn-sql)    
 :red_square: [1st Sprint Ref](https://github.com/codestates/im-sprint-learn-sql-reference)    
 :four: [Calendar Refactoring](https://github.com/minchjung/Calendar)   
-:six: Node.js - mysql `connection.query`   
-ㅤ➊ Bulk Insert by using [params]   
-ㅤ➋ query-handling-callback :arrow_right: result Object `result.insertId`      
+:six: **Node.js - mysql** `connection.query`   
+>ㅤ➊ **Bulk Insert** by using [params]   
+>ㅤ➋ query-handling-callback :arrow_right: **result Object** `result.insertId`      
