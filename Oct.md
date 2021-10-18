@@ -35,11 +35,11 @@
 :red_square: [1st Sprint Ref](https://github.com/codestates/im-sprint-learn-sql-reference)    
 :four: [Calendar Refactoring](https://github.com/minchjung/Calendar)   
 :six: **Node.js - mysql** `connection.query`   
->ㅤ➊ **Bulk Insert** by using [params]   
->ㅤ➋ query-handling-callback :arrow_right: **result Object** `result.insertId`  
-:red_square: [2nd Sprint Task](https://github.com/minchjung/im-sprint-cmarket-database)
-:red_square: [2nd Sprint Ref](https://github.com/minchjung/im-sprint-cmarket-database-reference)    
-
-:seven: **Node.js - Sequelize** `migration, seeds`  
+>ㅤ➊ **Bulk Insert** by using [params]     
+>ㅤ➋ query-handling-callback :arrow_right: **result Object** `result.insertId`     
+:red_square: [2nd Sprint Task](https://github.com/minchjung/im-sprint-cmarket-database)  
+:red_square: [2nd Sprint Ref](https://github.com/minchjung/im-sprint-cmarket-database-reference)     
+## Week4 
+:one: **Node.js - Sequelize** `migration, seeds`    
 :red_square: [3rd Sprint Task](https://github.com/minchjung/im-sprint-shortly-mvc)    
 :red_square: [3rd Sprint Ref](https://github.com/codestates/im-sprint-learn-shortly-mvc-reference)      
