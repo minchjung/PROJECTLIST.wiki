@@ -37,6 +37,7 @@
 :six: **Node.js - mysql** `connection.query`   
 >ㅤ➊ **Bulk Insert** by using [params]     
 >ㅤ➋ query-handling-callback :arrow_right: **result Object** `result.insertId`     
+
 :red_square: [2nd Sprint Task](https://github.com/minchjung/im-sprint-cmarket-database)  
 :red_square: [2nd Sprint Ref](https://github.com/minchjung/im-sprint-cmarket-database-reference)     
 ## Week4 
