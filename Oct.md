@@ -41,3 +41,5 @@
 ## Week4 
 :one: **Node.js - Sequelize** `migration, seeds`    
 :two: [3rd Sprint Task](https://github.com/minchjung/im-sprint-shortly-mvc), [Ref](https://github.com/codestates/im-sprint-learn-shortly-mvc-reference)      
+:three: NoSql-MongoDb
+:four: Segment Tree 
