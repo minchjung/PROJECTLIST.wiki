@@ -47,3 +47,10 @@
 :six: Session  
 :seven: Token    
 :eight: OAuth  
+## Week5  
+1️⃣ **Docker**   
+2️⃣ **AWS EC2**  
+3️⃣ **AWS S3**  
+4️⃣ **AWS Pipeline**  
+5️⃣ **AWS Deploy**, Setting of the Env  
+
