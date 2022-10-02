@@ -48,4 +48,5 @@
 :seven: Token    
 :eight: OAuth  
 
+What if you don’t really know who you are because you suppressed your inner self? You’ve suppressed the core of you. You’ve suppressed the best parts of you because you took on these other identities and these personas in an effort to make your life better. Because, you know, we all buy into some things about what we’re supposed to be doing and who we’re supposed to be. So what if you squelch that? 
 
